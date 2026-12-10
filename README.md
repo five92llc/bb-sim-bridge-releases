@@ -7,7 +7,7 @@ Get the latest version under **[Releases](../../releases/latest)**:
 | Computer | File |
 |---|---|
 | Windows 10/11 (64-bit) | `BBSimBridge-<version>-windows-x64-setup.exe` |
-| macOS 12 or newer (Apple silicon and Intel) | `BBSimBridge-<version>-macos.dmg` (open it, drag the app to Applications) |
+| macOS 13 or newer (Apple silicon and Intel) | `BBSimBridge-<version>-macos.dmg` (open it, drag the app to Applications) |
 
 Installed copies update themselves (Help → Check for updates). `SHA256SUMS.txt` lists the checksum of every file.
 
